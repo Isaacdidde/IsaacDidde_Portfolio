@@ -1,0 +1,252 @@
+/* -----------------------------------------------------
+   ROOT THEME VARIABLES  
+   Defines color palette, shadows, transitions, and layout.
+   These allow easy global design updates.
+----------------------------------------------------- */
+:root {
+    --bg: #f4f6f9;                      /* Page background */
+    --card-bg: #ffffff;                 /* Section/card background */
+    --primary: #0d6efd;                 /* Main accent color */
+    --primary-dark: #0b53c5;            /* Hover accent color */
+    --text-dark: #0d1b2a;               /* Primary text color */
+    --text-light: #6c757d;              /* Light/secondary text */
+    --gradient: linear-gradient(135deg, #0d1b2a, #1b263b); /* Hero gradient */
+
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);         /* Card shadow */
+    --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.12);   /* Hover shadow */
+    --radius: 16px;                                   /* Card border radius */
+    --transition: 0.25s ease-in-out;                 /* Default animation */
+}
+
+/* -----------------------------------------------------
+   GLOBAL STYLES
+----------------------------------------------------- */
+body {
+    background: var(--bg);
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: var(--text-dark);
+    scroll-behavior: smooth;             /* Smooth internal scrolling */
+}
+
+h2, h5 {
+    margin: 0;
+}
+
+/* -----------------------------------------------------
+   NAVBAR  
+----------------------------------------------------- */
+.navbar {
+    background: rgba(13, 27, 42, 0.85);   /* Transparent blur navbar */
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #e0e4e9 !important;            /* Soft white */
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-link:hover {
+    color: var(--primary) !important;      /* Accent hover color */
+}
+
+/* -----------------------------------------------------
+   HERO SECTION  
+   Full-viewport greeting section
+----------------------------------------------------- */
+.hero-section {
+    height: 100vh;
+    width: 100%;
+    padding: 0;
+    background: var(--gradient);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    animation: fadeUp 0.9s ease-out;
+}
+
+.hero-section h3 {
+    font-weight: 400;
+    opacity: 0.85;
+    animation: fadeUp 1.2s ease-out;
+}
+
+.hero-links a {
+    margin: 0 15px;
+    color: #d7e3ff;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.hero-links a:hover {
+    color: #8cc2ff;
+    text-decoration: underline;
+}
+
+/* -----------------------------------------------------
+   UNIVERSAL SECTION STYLE  
+   Applied to Objective, Experience, Education, Skills, etc.
+----------------------------------------------------- */
+.section-box {
+    background: var(--card-bg);
+    padding: 45px;
+    margin-bottom: 45px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.section-box:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    border-left: 6px solid var(--primary);
+    padding-left: 14px;
+    margin-bottom: 25px;
+}
+
+/* -----------------------------------------------------
+   LIST STYLES  
+----------------------------------------------------- */
+.section-box ul li {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* -----------------------------------------------------
+   SKILL CARDS  
+----------------------------------------------------- */
+.skill-card {
+    background: #f8faff;
+    border-radius: var(--radius);
+    padding: 22px;
+    border: 1px solid #e3e9f0;
+    transition: var(--transition);
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.skill-category {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.skill-tags span {
+    display: inline-block;
+    background: #eaf3ff;
+    border: 1px solid #cfe2ff;
+    color: var(--primary);
+    padding: 7px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 0.92rem;
+    transition: var(--transition);
+}
+
+.skill-tags span:hover {
+    background: #d8e6ff;
+}
+
+/* -----------------------------------------------------
+   BUTTONS  
+----------------------------------------------------- */
+.btn {
+    border-radius: 10px !important;
+    padding: 8px 14px;
+    font-weight: 500;
+    transition: var(--transition) !important;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+.btn-dark:hover {
+    opacity: 0.8;
+}
+
+/* -----------------------------------------------------
+   MODAL WINDOWS  
+   Used for certificate previews
+----------------------------------------------------- */
+.modal-content {
+    border-radius: var(--radius);
+}
+
+.modal-body img {
+    max-height: 85vh;
+    width: 100%;
+    object-fit: contain;
+    border-radius: var(--radius);
+}
+
+/* -----------------------------------------------------
+   FOOTER  
+----------------------------------------------------- */
+footer.footer {
+    width: 100%;
+    padding: 30px 0;
+    background: var(--text-dark);
+    color: #fff;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Footer link styling */
+.footer-link {
+    color: #9fb6cc;
+    text-decoration: none;
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    transition: 0.25s ease;
+}
+
+.footer-link:hover {
+    color: #cfe2ff;
+    text-decoration: underline;
+}
+
+/* -----------------------------------------------------
+   ANIMATIONS  
+----------------------------------------------------- */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

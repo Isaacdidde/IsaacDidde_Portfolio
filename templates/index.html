@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Metadata -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Didde Isaac | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+        rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+        rel="stylesheet"
+    />
+
+    <!-- Google Font: Inter -->
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" 
+        rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link 
+        rel="stylesheet" 
+        href="{{ url_for('static', filename='style.css') }}"
+    />
+</head>
+
+<!-- Global smooth scroll -->
+<script>
+    document.documentElement.style.scrollBehavior = "smooth";
+</script>
+
+<body>
+
+    <!-- ============================================================
+         NAVBAR (Fixed top navigation)
+    ============================================================ -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+        <div class="container">
+            
+            <!-- Brand Name -->
+            <a class="navbar-brand fw-bold" href="#">DIDDE ISAAC</a>
+
+            <!-- Mobile Toggle -->
+            <button 
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navMenu"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#objective">Objective</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certs">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- ============================================================
+         MAIN CONTENT WRAPPER
+    ============================================================ -->
+    <div class="container content">
+
+        <!-- ============================================================
+             HERO SECTION (Full-screen intro card)
+        ============================================================ -->
+        <section id="hero" class="hero-section d-flex flex-column justify-content-center align-items-center text-center">
+            
+            <!-- Name -->
+            <h1 class="display-3 fw-bold">DIDDE ISAAC</h1>
+
+            <!-- Profession -->
+            <h3 class="mt-2 text-light">Cybersecurity Analyst</h3>
+
+            <!-- Contact Links -->
+            <div class="hero-links mt-4">
+                <a href="mailto:diddeisaac@gmail.com" target="_blank">
+                    <i class="fa-solid fa-envelope"></i> Gmail
+                </a>
+
+                <a href="tel:+917223967442">
+                    <i class="fa-solid fa-phone"></i> Call
+                </a>
+
+                <a href="https://www.linkedin.com/in/didde-isaac" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+
+                <a href="https://github.com/Isaacdidde" target="_blank">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- ============================================================
+             OBJECTIVE SECTION
+        ============================================================ -->
+        <section id="objective" class="section-box">
+
+            <h2 class="section-title">Objective</h2>
+
+            <ul style="line-height: 1.7; font-size: 1.05rem;">
+
+                <li>Motivated and detail-oriented cybersecurity learner with a solid foundation in system administration, networking, and technical support.</li>
+
+                <li>Hands-on experience in analyzing logs, identifying security incidents, and working with SOC tools such as SIEM platforms, Wireshark, Suricata, tcpdump, and vulnerability assessment utilities.</li>
+
+                <li>Certified in Google Cybersecurity and TCM IT Support, demonstrating strong knowledge in threat detection, incident documentation, and defensive security practices.</li>
+
+                <li>Experienced in troubleshooting, customer support workflows, ticket handling, and operational processes with a focus on accuracy and efficiency.</li>
+
+                <li>Actively building skills in cloud fundamentals, Linux operations, scripting, and blue-team security techniques within structured home-lab environments.</li>
+
+                <li>Seeking opportunities to apply analytical thinking, strengthen organizational security posture, and grow into a well-rounded Cybersecurity Analyst through practical, real-world work.</li>
+            
+            </ul>
+
+        </section>
+
+
+        <!-- ============================================================
+             EXPERIENCE SECTION
+        ============================================================ -->
+        <section id="experience" class="section-box">
+
+            <h2 class="section-title">Experience</h2>
+
+            <h5>Customer Support Executive — Niftel Communications (Blinkit)</h5>
+            <p><strong>Mar 2023 – May 2024</strong></p>
+
+            <ul>
+                <li>Ensured high quality customer support, maintaining 95% CSAT.</li>
+                <li>Handled troubleshooting, billing queries, and service upgrades.</li>
+                <li>Trained 30+ new hires on CRM tools and workflow procedures.</li>
+                <li>Recognized twice as “Employee of the Month”.</li>
+                <li>Reduced operational errors by 10% through improved process adherence.</li>
+            </ul>
+
+        </section>
+
+
+        <!-- ============================================================
+             EDUCATION SECTION
+        ============================================================ -->
+        <section id="education" class="section-box">
+
+            <h2 class="section-title">Education</h2>
+
+            <h5>Masters of Computer Application — CSVTU</h5>
+            <p>August 2024 – Current</p>
+
+            <h5>B.Sc. Computer Science — Hemchand Yadav University</h5>
+            <p>June 2021 – May 2024</p>
+
+            <h5>12th CGBSE — Jyoti Vidyalaya</h5>
+            <p>June 2019 – May 2020</p>
+
+            <h5>10th CGBSE — Jyoti Vidyalaya</h5>
+            <p>June 2017 – May 2018</p>
+
+        </section>
+
+
+        <!-- ============================================================
+             SKILLS SECTION
+        ============================================================ -->
+        <section id="skills" class="section-box">
+
+            <h2 class="section-title">Skills</h2>
+
+            <div class="row gy-4">
+
+                <!-- Cyber & SOC Skills -->
+                <div class="col-md-6">
+                    <div class="skill-card p-3">
+                        <h5 class="skill-category">
+                            <i class="fa-solid fa-shield-halved"></i> Cyber & SOC Skills
+                        </h5>
+                        <div class="skill-tags">
+                            <span>SIEM</span>
+                            <span>Log Analysis</span>
+                            <span>Threat Intelligence</span>
+                            <span>Vulnerability Assessment</span>
+                            <span>MITRE ATT&CK</span>
+                            <span>OWASP Top 10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="col-md-6">
+                    <div class="skill-card p-3">
+                        <h5 class="skill-category">
+                            <i class="fa-solid fa-toolbox"></i> Tools
+                        </h5>
+                        <div class="skill-tags">
+                            <span>Wireshark</span>
+                            <span>Splunk</span>
+                            <span>Nmap</span>
+                            <span>Yara</span>
+                            <span>Suricata</span>
+                            <span>Burp Suite (basic)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Networking -->
+                <div class="col-md-6">
+                    <div class="skill-card p-3">
+                        <h5 class="skill-category">
+                            <i class="fa-solid fa-network-wired"></i> Networking
+                        </h5>
+                        <div class="skill-tags">
+                            <span>TCP/IP</span>
+                            <span>Firewalls</span>
+                            <span>IDS / IPS</span>
+                            <span>Routing Basics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Operating Systems -->
+                <div class="col-md-6">
+                    <div class="skill-card p-3">
+                        <h5 class="skill-category">
+                            <i class="fa-solid fa-computer"></i> Operating Systems
+                        </h5>
+                        <div class="skill-tags">
+                            <span>Windows</span>
+                            <span>Linux</span>
+                            <span>Kali Linux</span>
+                            <span>Command Line</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="col-md-6">
+                    <div class="skill-card p-3">
+                        <h5 class="skill-category">
+                            <i class="fa-solid fa-code"></i> Programming & Scripting
+                        </h5>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>Bash</span>
+                            <span>PowerShell</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="col-md-6">
+                    <div class="skill-card p-3">
+                        <h5 class="skill-category">
+                            <i class="fa-solid fa-users"></i> Soft Skills
+                        </h5>
+                        <div class="skill-tags">
+                            <span>Problem-Solving</span>
+                            <span>Teamwork</span>
+                            <span>Adaptability</span>
+                            <span>Documentation</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ============================================================
+             CERTIFICATIONS SECTION
+        ============================================================ -->
+        <section id="certs" class="section-box">
+
+            <h2 class="section-title">Certifications</h2>
+
+            <!-- TCM -->
+            <div class="mb-4">
+                <h5>IT Help Desk Technical Certificate – TCM Security</h5>
+                <p>May 2025</p>
+                <button 
+                    class="btn btn-primary btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#tcmModal"
+                >
+                    View Certificate
+                </button>
+            </div>
+
+            <!-- Google -->
+            <div class="mb-4">
+                <h5>Google Cybersecurity Professional Certificate – Coursera</h5>
+                <p>October 2025</p>
+                <button 
+                    class="btn btn-primary btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#googleModal"
+                >
+                    View Certificate
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- ============================================================
+             PROJECTS SECTION
+        ============================================================ -->
+       <!-- Projects -->
+<section id="projects" class="section-box">
+    <h2 class="section-title">Projects</h2>
+
+    <!-- Password Manager Project -->
+    <div class="mb-4">
+        <h5>Password Manager</h5>
+        <p>
+            A secure password manager with encryption, login module, 2FA, 
+            password generator, strength indicator, and database storage.
+        </p>
+
+        <a href="/password-manager" class="btn btn-primary btn-sm">
+            View Details
+        </a>
+    </div>
+
+    <!-- Cybersecurity Home Lab -->
+    <div class="mb-4">
+        <h5>Cybersecurity Home Lab</h5>
+        <p>
+            A hands-on lab environment featuring SIEM setup, log analysis, attack 
+            simulations, and virtualized networks for practicing cybersecurity concepts.
+        </p>
+
+        <a href="/home-lab" class="btn btn-primary btn-sm">
+            View Details
+        </a>
+    </div>
+</section>
+
+
+        </section>
+
+    </div> <!-- END content container -->
+
+
+    <!-- ============================================================
+         FOOTER SECTION
+    ============================================================ -->
+    <footer class="footer text-center">
+
+        <p>Thank you for visiting my portfolio!</p>
+
+        <div class="footer-contact mt-2">
+            <p 
+                style="
+                    margin: 0; 
+                    font-size: 1rem; 
+                    display: flex; 
+                    justify-content: center; 
+                    gap: 12px; 
+                    align-items: center;
+                "
+            >
+                <!-- Gmail -->
+                <a href="mailto:diddeisaac@gmail.com" class="footer-link">
+                    <i class="fa-solid fa-envelope"></i> diddeisaac@gmail.com
+                </a>
+
+                <span style="color: #9fb6cc;">|</span>
+
+                <!-- Phone -->
+                <a href="tel:+917223967442" class="footer-link">
+                    <i class="fa-solid fa-phone"></i> +91 7223967442
+                </a>
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- ============================================================
+         MODALS (Certificate Image Viewer)
+    ============================================================ -->
+
+    <!-- TCM Certificate Modal -->
+    <div class="modal fade" id="tcmModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                
+                <div class="modal-header">
+                    <h5 class="modal-title">TCM Security – IT Help Desk Certificate</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body text-center">
+                    <img 
+                        src="{{ url_for('static', filename='tcm_cert.png') }}" 
+                        class="img-fluid rounded shadow"
+                    >
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Google Certificate Modal -->
+    <div class="modal fade" id="googleModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Google Cybersecurity Certificate</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body text-center">
+                    <img 
+                        src="{{ url_for('static', filename='gcsc_cert.png') }}" 
+                        class="img-fluid rounded shadow"
+                    >
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ============================================================
+         JAVASCRIPT SOURCES
+    ============================================================ -->
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
